@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="285892ac32fc48aaa95c5a79534a9375" Name="Diagram1">
+        <EntityTypeShape EntityType="user28Model.Brands" Width="1.5" PointX="0.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Categories" Width="1.5" PointX="8.25" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Countris" Width="1.5" PointX="3" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.MachineStatuses" Width="1.5" PointX="3" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.MachineTypes" Width="1.5" PointX="3" PointY="10.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.ManufactureCompanis" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Models" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.OrderDetails" Width="1.5" PointX="12.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Orders" Width="1.5" PointX="7.5" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.PaimentMethods" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Products" Width="1.5" PointX="10.5" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Propensityes" Width="1.5" PointX="8.25" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Services" Width="1.5" PointX="10.5" PointY="5.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.UserRoles" Width="1.5" PointX="3" PointY="18.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Users" Width="1.5" PointX="5.25" PointY="17" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.VendingMachines" Width="1.5" PointX="5.25" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="user28Model.Calibration" Width="1.5" PointX="7.5" PointY="1.375" IsExpanded="true" />
+        <AssociationConnector Association="user28Model.FK_Models_Brands" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_VendingMachines_Countris" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_VendingMachines_MachineStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_VendingMachines_MachineTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_VendingMachines_ManufactureCompanis" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_VendingMachines_Models" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_OrderDetails_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_OrderDetails_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Orders_PaimentMethods" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Orders_VendingMachines" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Products_Propensityes" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Services_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Services_VendingMachines" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Users_UserRoles" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Calibration_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="user28Model.FK_Calibration_VendingMachines" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

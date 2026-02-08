@@ -1,0 +1,98 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="65"/>
+            <RowDefinition />
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="180"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Grid Grid.Column="1">
+                <Frame Margin="10" x:Name="mainFrame1" NavigationUIVisibility="Hidden">
+                    
+                </Frame>
+            </Grid>
+            <Grid Grid.Column="0" Background="#34495e">
+                <StackPanel>
+                    <Button Background="Transparent" Content="" Height="40"/>
+                    <Button Background="Transparent" Content="монитор ТА" Foreground="White" Height="40" Click="Button_Click"/>
+                    <Button Background="Transparent" Content="" Height="40">
+                        <Button.ContextMenu>
+                            <ContextMenu>
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                            </ContextMenu>
+                        </Button.ContextMenu>
+                    </Button>
+                    <Button Name="admButton" Background="Transparent" Content="администрирование" Click="Button_Click_1" Foreground="White" Height="40">
+                        <Button.ContextMenu>
+                            <ContextMenu>
+                                <MenuItem Header="sasa" Background="AliceBlue" Click="Button_Click"/>
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue"/>
+                                <MenuItem Header="sasa" Background="AliceBlue"/>
+                            </ContextMenu>
+                        </Button.ContextMenu>
+                    </Button>
+                    <Button Background="Transparent" Content="" Height="40">
+                        <Button.ContextMenu>
+                            <ContextMenu>
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                                <MenuItem Header="sasa" Background="AliceBlue" />
+                            </ContextMenu>
+                        </Button.ContextMenu>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="0" Background="#34495e">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="vending digital" FontSize="30" Margin="10" Foreground="White" VerticalAlignment="Center"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                <TextBlock Name="PageNameTextBlok" FontSize="20" Foreground="White"  HorizontalAlignment="Center"  Text="Главная"/>
+            </StackPanel>
+            <Button Grid.Column="2" Margin="9" Background="Transparent" Width="140" HorizontalAlignment="Right" Click="Button_Click_1" >
+                <StackPanel Orientation="Horizontal">
+                    <Border Background="Gray" Width="40" Height="40" CornerRadius="30" Margin="0 0 10 0">
+                    <TextBlock Text="A" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="20"/>
+                    </Border>
+
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Name="NameTextBlok" Text="Автоматов А.А" Background="Transparent" Foreground="White"/>
+                        <TextBlock Name="RoleTextBlok" Text="Франчайзер" Background="Transparent" Foreground="White"/>
+                    </StackPanel>
+                    
+                </StackPanel>
+                <Button.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="мой профиль"/>
+                        <MenuItem Header="мой профиль"/>
+                        <MenuItem Header="выход"/>
+                    </ContextMenu>
+                </Button.ContextMenu>
+            </Button>
+            
+        </Grid>
+
+        
+    </Grid>
+</Window>

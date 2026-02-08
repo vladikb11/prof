@@ -1,0 +1,488 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\countri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\countri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\machinestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\machinestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\machinetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\machinetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\gc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\gc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\machinestatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\machinestatuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\postmancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\postmancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\calibrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\calibrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\countricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\countricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\machinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\machinetypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\machinetypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\manufacturecompanicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\manufacturecompanicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\modelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MachinesPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\DashBoardPage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0431\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0432.\u0441\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\apu\\apu\\apu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3764C2C8-3C40-48A8-AF04-29B065EF5A06}|APU\\APU.csproj|solutionrelative:apu\\apu.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GC.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\GC.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\GC.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\GC.cs",
+              "RelativeToolTip": "APU\\Controllers\\GC.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA0wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T02:48:42.414Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Countri.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\Countri.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\Countri.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\Countri.cs",
+              "RelativeToolTip": "APU\\Models\\Countri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:36:13.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MachineStatus.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\MachineStatus.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\MachineStatus.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\MachineStatus.cs",
+              "RelativeToolTip": "APU\\Models\\MachineStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:35:56.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MachineType.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\MachineType.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\MachineType.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\MachineType.cs",
+              "RelativeToolTip": "APU\\Models\\MachineType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:35:37.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\Model.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\Model.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\Model.cs",
+              "RelativeToolTip": "APU\\Models\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:35:10.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\User.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\User.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\User.cs",
+              "RelativeToolTip": "APU\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T05:14:01.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "APU\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T03:17:35.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\OrdersController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "APU\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T03:15:56.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\UserController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\UserController.cs",
+              "RelativeToolTip": "APU\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:39:18.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManufactureCompaniController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\ManufactureCompaniController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\ManufactureCompaniController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\ManufactureCompaniController.cs",
+              "RelativeToolTip": "APU\\Controllers\\ManufactureCompaniController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:38:41.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MachineTypeController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachineTypeController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\MachineTypeController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachineTypeController.cs",
+              "RelativeToolTip": "APU\\Controllers\\MachineTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:13:36.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MachineStatusController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachineStatusController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\MachineStatusController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachineStatusController.cs",
+              "RelativeToolTip": "APU\\Controllers\\MachineStatusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:12:56.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CountriCOntroller.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\CountriCOntroller.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\CountriCOntroller.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\CountriCOntroller.cs",
+              "RelativeToolTip": "APU\\Controllers\\CountriCOntroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:12:07.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\Category.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\Category.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\Category.cs",
+              "RelativeToolTip": "APU\\Controllers\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:11:26.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CalibrationController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\CalibrationController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\CalibrationController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\CalibrationController.cs",
+              "RelativeToolTip": "APU\\Controllers\\CalibrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:10:50.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\BrandController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "APU\\Controllers\\BrandController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:10:17.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ModelController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\ModelController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\ModelController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\ModelController.cs",
+              "RelativeToolTip": "APU\\Controllers\\ModelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T06:09:26.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PostmanController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\PostmanController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\PostmanController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\PostmanController.cs",
+              "RelativeToolTip": "APU\\Controllers\\PostmanController.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAowM0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:59:58.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Program.cs",
+              "RelativeDocumentMoniker": "APU\\Program.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Program.cs",
+              "RelativeToolTip": "APU\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T07:10:36.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\UserRole.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\UserRole.cs",
+              "RelativeToolTip": "APU\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T03:35:22.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserRoleController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\UserRoleController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\UserRoleController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\UserRoleController.cs",
+              "RelativeToolTip": "APU\\Controllers\\UserRoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T03:35:17.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MachinesPage.xaml.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MachinesPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MachinesPage.xaml.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MachinesPage.xaml.cs",
+              "RelativeToolTip": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MachinesPage.xaml.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAiwHQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:31:40.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DashBoardPage.xaml.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\DashBoardPage.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\DashBoardPage.xaml.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\DashBoardPage.xaml.cs",
+              "RelativeToolTip": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\DashBoardPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:31:20.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MachinesController.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachinesController.cs",
+              "RelativeDocumentMoniker": "APU\\Controllers\\MachinesController.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Controllers\\MachinesController.cs",
+              "RelativeToolTip": "APU\\Controllers\\MachinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:24:32.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VendingMachine.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\VendingMachine.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\VendingMachine.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\VendingMachine.cs*",
+              "RelativeToolTip": "APU\\Models\\VendingMachine.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:21:31.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MainWindow.xaml.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\2026 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T03:02:09.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "APU\\Models\\AppDbContext.cs",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "APU\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T05:36:27.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\appsettings.json",
+              "RelativeDocumentMoniker": "APU\\appsettings.json",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\appsettings.json",
+              "RelativeToolTip": "APU\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T05:30:10.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "APU.csproj",
+              "DocumentMoniker": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\APU.csproj",
+              "RelativeDocumentMoniker": "APU\\APU.csproj",
+              "ToolTip": "Z:\\3\u0439 \u043A\u0443\u0440\u0441\\362\\\u0411\u0430\u0439\u0433\u0430\u0447\u0451\u0432 \u0412.\u0421\\\u0432\u0441\u044F\u043A\u043E\u0435 \u0440\u0430\u0437\u043D\u043E\u0435\\\u043F\u0440\u043E\u0444\u0435\u0441\u0438\u043E\u043D\u0430\u043B\u044B 2026\\\u0432\u0441\u0435 \u0437\u0430\u043D\u043E\u0432\u043E\\APU\\APU\\APU.csproj",
+              "RelativeToolTip": "APU\\APU.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T05:28:24.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

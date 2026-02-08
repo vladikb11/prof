@@ -1,0 +1,488 @@
+{
+  "info": {
+    "name": "Auto-generated GC API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Brand",
+      "item": [
+        {
+          "name": "GET All Brand",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Brand"
+          }
+        },
+        {
+          "name": "GET Brand by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Brand/1"
+          }
+        },
+        {
+          "name": "POST Create Brand",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Brand",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Brand",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Brand/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Brand",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Brand/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Calibratuon",
+      "item": [
+        {
+          "name": "GET All Calibratuon",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Calibratuon"
+          }
+        },
+        {
+          "name": "GET Calibratuon by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Calibratuon/1"
+          }
+        },
+        {
+          "name": "POST Create Calibratuon",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Calibratuon",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Calibratuon",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Calibratuon/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Calibratuon",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Calibratuon/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Category",
+      "item": [
+        {
+          "name": "GET All Category",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Category"
+          }
+        },
+        {
+          "name": "GET Category by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Category/1"
+          }
+        },
+        {
+          "name": "POST Create Category",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Category",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Category",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Category/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Category",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Category/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Machines",
+      "item": [
+        {
+          "name": "GET All Machines",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Machines"
+          }
+        },
+        {
+          "name": "GET Machines by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Machines/1"
+          }
+        },
+        {
+          "name": "POST Create Machines",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Machines",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Machines",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Machines/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Machines",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Machines/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "MachineStatus",
+      "item": [
+        {
+          "name": "GET All MachineStatus",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/MachineStatus"
+          }
+        },
+        {
+          "name": "GET MachineStatus by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/MachineStatus/1"
+          }
+        },
+        {
+          "name": "POST Create MachineStatus",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/MachineStatus",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update MachineStatus",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/MachineStatus/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE MachineStatus",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/MachineStatus/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ManufactureCompani",
+      "item": [
+        {
+          "name": "GET All ManufactureCompani",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/ManufactureCompani"
+          }
+        },
+        {
+          "name": "GET ManufactureCompani by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/ManufactureCompani/1"
+          }
+        },
+        {
+          "name": "POST Create ManufactureCompani",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/ManufactureCompani",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update ManufactureCompani",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/ManufactureCompani/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE ManufactureCompani",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/ManufactureCompani/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Model",
+      "item": [
+        {
+          "name": "GET All Model",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Model"
+          }
+        },
+        {
+          "name": "GET Model by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Model/1"
+          }
+        },
+        {
+          "name": "POST Create Model",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Model",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Model",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Model/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Model",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Model/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Postman",
+      "item": [
+        {
+          "name": "GET All Postman",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Postman"
+          }
+        },
+        {
+          "name": "GET Postman by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/Postman/1"
+          }
+        },
+        {
+          "name": "POST Create Postman",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/Postman",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update Postman",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/Postman/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE Postman",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/Postman/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "GET All User",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/User"
+          }
+        },
+        {
+          "name": "GET User by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/User/1"
+          }
+        },
+        {
+          "name": "POST Create User",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/User",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update User",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/User/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE User",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/User/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "UserRole",
+      "item": [
+        {
+          "name": "GET All UserRole",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/UserRole"
+          }
+        },
+        {
+          "name": "GET UserRole by ID",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/UserRole/1"
+          }
+        },
+        {
+          "name": "POST Create UserRole",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/UserRole",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT Update UserRole",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/UserRole/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  // \u0437\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u0434\u0430\u043D\u043D\u044B\u0435\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE UserRole",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/UserRole/1"
+          }
+        }
+      ]
+    }
+  ]
+}

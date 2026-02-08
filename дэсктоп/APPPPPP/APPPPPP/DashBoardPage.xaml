@@ -1,0 +1,224 @@
+﻿<UserControl x:Class="APPPPPP.DashBoardPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:APPPPPP"
+        mc:Ignorable="d"
+        Height="450" Width="800">
+    <Grid>
+        <WrapPanel Background="#FFEDEDED">
+            <Border Background="White"  Margin="20 20 0 20" Padding="20">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="  Эффективность сети  "
+                              FontSize="16"
+                              FontWeight="Bold"
+                              Foreground="#2c3e50" Margin="-20,-20,-20,20" Background="#FFAFAFAF"/>
+
+                    <StackPanel Grid.Row="1" VerticalAlignment="Center">
+                        <TextBlock x:Name="EfficiencyText"
+                                  Text="85%"
+                                  FontSize="36"
+                                  FontWeight="Bold"
+                                  Foreground="#27ae60"
+                                  HorizontalAlignment="Center"/>
+
+                        <TextBlock Text="работающих аппаратов"
+                                  FontSize="12"
+                                  Foreground="#7f8c8d"
+                                  HorizontalAlignment="Center"/>
+
+                        <ProgressBar x:Name="EfficiencyProgress"
+                                    Value="85"
+                                    Maximum="100"
+                                    Height="10"
+                                    Margin="0,10,0,0"
+                                    Foreground="#27ae60"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Border Margin="20" >
+                <Grid Background="White">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="Состояние сети"
+                              FontSize="16"
+                              FontWeight="Bold"
+                              Foreground="#2c3e50" Background="#FFAFAFAF"/>
+
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" 
+                               VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <StackPanel Margin="5">
+                            <Border Width="60" Height="60" 
+                                   CornerRadius="30" 
+                                   Background="#27ae60">
+                                <TextBlock x:Name="WorkingCount"
+                                          Text="7"
+                                          Foreground="White"
+                                          FontSize="24"
+                                          FontWeight="Bold"
+                                          HorizontalAlignment="Center"
+                                          VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Работает"
+                                      HorizontalAlignment="Center"
+                                      Foreground="#27ae60"
+                                      FontWeight="Bold"
+                                      Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Margin="5">
+                            <Border Width="60" Height="60" 
+                                   CornerRadius="30" 
+                                   Background="#e74c3c">
+                                <TextBlock x:Name="BrokenCount"
+                                          Text="4"
+                                          Foreground="White"
+                                          FontSize="24"
+                                          FontWeight="Bold"
+                                          HorizontalAlignment="Center"
+                                          VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Не работает"
+                                      HorizontalAlignment="Center"
+                                      Foreground="#e74c3c"
+                                      FontWeight="Bold"
+                                      Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Margin="5">
+                            <Border Width="60" Height="60" 
+                                   CornerRadius="30" 
+                                   Background="#3498db">
+                                <TextBlock x:Name="MaintenanceCount"
+                                          Text="2"
+                                          Foreground="White"
+                                          FontSize="24"
+                                          FontWeight="Bold"
+                                          HorizontalAlignment="Center"
+                                          VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Обслуживание"
+                                      HorizontalAlignment="Center"
+                                      Foreground="#3498db"
+                                      FontWeight="Bold"
+                                      Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Border Background="White" Margin="0 20 0 0" >
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Grid.Row="0" Text="Сводка" FontSize="20" Background="#FFAFAFAF">
+
+                    </TextBlock>
+                    <StackPanel Grid.Row="1">
+                        <Label>денег в ТА</Label>
+                        <Label>сдача в ТА</Label>
+                        <Label>выручка, сегодня</Label>
+                        <Label>выручка, вчера</Label>
+                        <Label>инкасированно сегодня</Label>
+                        <Label>инкасированно сегодня</Label>
+                        <Label>Обслуженно ТА</Label>
+                    </StackPanel>
+                    <StackPanel Grid.Row="1" Margin="255 0 0 0 ">
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                        <Label>2700</Label>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Border>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                </Grid>
+            </Border>
+
+            <Border Background="White"  Margin="20 0 0 20"  Width="448" Height="194">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Background="#FFAFAFAF"  Text="Динамика продаж за 10 дней"
+                              FontSize="16"
+                              FontWeight="Bold"
+                              Foreground="#2c3e50"/>
+
+                    <StackPanel Margin="10" Grid.Row="1" Orientation="Horizontal" >
+                        <Border Width="90" Height="20" Margin="10 0 10 0" CornerRadius="25">
+                            <Button Name="asdq" Click="Button_click" Width="90" Height="20"  Content="по сумме" Background="White" HorizontalAlignment="Center"/>
+                        </Border>
+                        <Border Width="90" Height="20" Margin="10 0 10 0" CornerRadius="25">
+                            <Button Name="asd" Click="Button1_click" Width="90" Height="20"  Content="по количеству" Background="White" HorizontalAlignment="Center"/>
+                        </Border>
+                    </StackPanel>
+
+                    <Canvas Grid.Row="2" Margin="0,20,0,0" Background="Transparent">
+                        <Line X1="50" Y1="20" X2="50" Y2="170" Stroke="#7f8c8d" StrokeThickness="2" HorizontalAlignment="Center" Height="113" VerticalAlignment="Top"/>
+                        <Line X1="20" Y1="0" X2="350" Canvas.Top="108" HorizontalAlignment="Left" VerticalAlignment="Center" Width="461" Stroke="#7f8c8d"/>
+                    </Canvas>
+                </Grid>
+            </Border>
+
+            <Border Margin="20" Background="White">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock Text="Новости" Background="#FFAFAFAF"/>
+                    <Grid Grid.Row="1">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="auto"/>
+                            <ColumnDefinition Width="auto"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Row="1" Grid.Column="0">
+                            <Label>20.11.2025</Label>
+                            <Label>20.11.2025</Label>
+                            <Label>21.11.2025</Label>
+                            <Label>21.11.2025</Label>
+                            <Label>22.11.2025</Label>
+                            <Label>22.11.2025</Label>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Grid.Column="1">
+                            <Label>интересные новости</Label>
+                            <Label>очень интересные новости</Label>
+                            <Label>безумно интересные новсти</Label>
+                            <Label>метеорит очень сильно упал на землю</Label>
+                            <Label>пум пурум</Label>
+                            <Label>выходной</Label>
+                        </StackPanel>
+                    </Grid>
+
+                </Grid>
+            </Border>
+
+        </WrapPanel>
+    </Grid>
+</UserControl>
